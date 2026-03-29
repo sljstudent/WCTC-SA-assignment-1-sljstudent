@@ -11,9 +11,14 @@ public class Main {
         ArrayList<Talkable> zoo = new ArrayList<>();
 
         // Lines to Replace Begin Here
-        zoo.add(new Dog(true, "Bean"));
-        zoo.add(new Cat(9, "Charlie"));
-        zoo.add(new Teacher(44, "Stacy Read"));
+//        zoo.add(new Dog(true, "Bean"));
+//        zoo.add(new Cat(9, "Charlie"));
+//        zoo.add(new Teacher(44, "Stacy Read"));
+
+        UserInput input = new UserInput(zoo);
+        input.addAnimal();
+        input.addAnimal();
+        input.addAnimal();
         // End Lines to Replace
 
         for (Talkable thing : zoo) {
@@ -33,5 +38,7 @@ public class Main {
     public static void printOut(Talkable p) {
         System.out.println(p.getName() + " says=" + p.talk());
         outFile.fileWrite(p.getName() + " | " + p.talk());
+        //I don't enjoy that the output doesn't do anything with mice killed
+        //or the friendliness of the dog. grrr/woof!
     }
 }

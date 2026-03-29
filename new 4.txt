@@ -1,0 +1,73 @@
+Object Oriented Design
+
+Design matters!
+good software is not rigid
+when you change things it cascades into many changs.
+Fragile: when you change things they break
+
+Good software is Portable, bits can be reused in other programs.
+
+Everytime you touch the code there is a cost
+-write
+test
+debug...
+
+in 2017 1/3 projects complete on time
+those that were finally released contain just 52 percent of features customer asked for
+
+OO
+-identify the requirments of the system
+-The system SHALL
+starts the focus on objects
+
+sometimes the classes become objects, sometimes a one to one
+Player class can be 'each player'
+cards can be many
+6 players is one class of many people
+
+nouns verbs adjectives
+
+news feed with articles
+
+title
+image
+content
+metatags
+
+feed is array list - class
+
+classes are blueprints of real world entities?
+
+General REsponsibilty Assignment Software Patterns (or principals)
+
+Noun - methods
+GRASP is more of a learning aide than a guide
+1 information expert
+2 creator
+3 low coupling
+4 controller
+5 high cohesion
+6 ploymorphism
+7 pure fabrication
+8 indirection
+9 protected variations
+
+In library clas responsible for checking out books to borrower
+information expert the object that has most of the information 
+
+creator
+bike has two wheels and a frame
+bike object contains wheel and frame
+and it uses them so.
+
+
+
+cohesion
+-things that go together are put together
+
+Patterns
+-polymorphism
+-pure fabrication - clas made upu solely to achieve low coupoing, high cohesion
+-indirection
+-fuddle wuddle
+
